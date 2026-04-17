@@ -1,0 +1,621 @@
+@import url('../plugins/fontawesome-free-6.6.0-web/css/all.min.css');
+
+*{
+  margin: 0 ;
+  box-sizing: border-box;
+  padding: 0;
+}
+a{
+  text-decoration: none;
+}
+ol,ul{
+  list-style: none;
+}
+body{
+  font-family: "Poppins", sans-serif ;
+}
+
+.head{
+  height: 95px;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: fixed;
+  background-color: rgb(27, 23, 27);
+  /* width: 100%; */
+  margin-left: 20%;
+  padding: 0 10px;
+}
+.logo-name{
+  color: aqua;
+  text-transform: capitalize;
+  padding: 10px ;
+  font-size: 24px;
+}
+.logo-name h2{
+  padding: 10px 0;
+}
+
+.logo{
+  position: relative;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 10px 20px;
+  margin-right: 40px;
+  background-color:aqua;
+  /* color: whitesmoke; */
+  text-align: center;
+  font-size: 20px;
+  border-radius: 10px;
+  width: 20%;
+} 
+.logo:hover .menu{
+  display: block;
+}
+
+.menu{
+  position: absolute;
+  display: none;
+  top: 80px;
+  width: 200px;
+  border: 1px solid aqua;
+  border-radius: 5px;
+  background: linear-gradient(#262931,rgba(67, 105, 127,1));
+  
+}
+.menu li{
+  margin-bottom: 10px;
+  text-align: center;
+
+}
+.menu li a {
+  display: block;
+  padding: 10px 0;
+  color:aqua;
+}
+.menu li a i{
+  margin-left: 10px;
+}
+.logo span i{
+  font-size: 32px;
+  color: black;
+ }
+ .logo span i:hover{
+  padding-top: 20px;
+  transition: 0.2s;
+  color: darkslategray;
+  }
+  
+.l-name {
+  margin-left: 10px; 
+  cursor: pointer;
+}
+
+.l-name h3{
+  margin-bottom: 10px;
+}
+.l-name h5 {
+  color: black;
+  font-size: 18px;
+}
+.logo span{
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.admin-icon{
+  display: block;
+  justify-content: center;
+  text-align: center;
+  padding: 20px 20px;
+  border-bottom: 2px solid rgb(47, 27, 27);
+  font-size: 25px;
+  background-color: (255, 255, 255, 0.856);
+  
+}
+.admin-icon a{
+  display: block;
+  color: aqua;
+  text-decoration: none;
+  font-size: xx-large;
+  padding: 12px 5px;
+}
+.admin-icon i{
+  margin-right: 10px;
+  font-size: 20px;
+  transition: 0.4s;
+  font-size: xx-large;
+}
+.side-bar{
+  background-color: rgb(27, 23, 27);
+  width: 20%;
+  position: fixed;
+  min-height:100vh;
+  border: 2px solid rgb(47, 27, 27);
+}
+
+main{
+ display: flex;
+ justify-content: space-between;
+ align-items: flex-start;
+ } 
+.navbar{
+  padding: 10px 0px;
+
+}
+.subline{
+  display: none;
+}
+ul.subline>li{
+  border-bottom: none;
+  margin-left: 45px;
+}
+.navbar li {
+ position: relative;
+ display: block;
+ margin-bottom: 10px;
+border-bottom: 2px solid rgb(47, 27, 27);
+} 
+.navbar li a {
+  display: block;
+  text-transform: capitalize;
+  color: aqua;
+  text-decoration: none;
+  box-sizing: border-box;
+  font-size: 21px;
+  transition: .2s;
+  padding: 10px;
+  
+}
+.down{
+  float: right;
+}
+.navbar li a:hover{
+  padding-left: 25px;
+  color:rgb(180, 180, 229) ;
+} 
+.navbar li:hover .subline{
+  display: block;
+}
+.navbar li a i {
+  margin-right: 7px;
+}
+.right-side{
+  width: 100%;
+  margin-left: 20%;
+  margin-top: 95px;
+  background-color:white ;
+  
+}
+.main-content{
+  padding: 20px;
+}
+.box-container{
+  padding: 25px 0;
+  width: 100%;
+  height: auto;
+  margin-bottom: 220px;
+ }
+ .box{
+  padding: 0 10px;
+  display: flex;
+  margin-top: 20px;
+ }
+ .bradcrum{
+  margin: 40px 0;
+  background-color: rgb(233, 237, 241);
+ }
+ .bradcrum a{
+  display: block;
+  padding: 10px 20px;
+  color: black;
+ }
+ .flex-box{
+  padding: 20px 0;
+  width: 18%;
+  background-color:aqua;
+  margin: 0 11px;
+  border-radius: 10px;
+  font-size: 25px;
+  text-align: center;
+  }
+
+.flex-box h5{
+  font-size: 20px;
+  color:rgb(31, 49, 49);
+  font-family: "Poppins", sans-serif;
+  margin : 20px 0;
+}
+.flex-box label{
+  color: rgb(31, 49, 49);
+  padding: 10px 0;
+}
+.flex-box i{
+  margin-right: 5px;
+}
+
+.footer-text{
+  /* position: relative; */
+  width: 80%;
+  margin-left: 20%;
+  padding: 20px 0;
+  bottom: 0;
+  text-align: center;
+  background-color: rgb(233, 237, 241);
+}
+ 
+  /* create page css  */
+
+  .grid-form1{
+    background: #fff;
+     margin: 30px 15px;
+    padding: 20px 10px;
+    border: 1px solid #475369;
+    border-radius: 4px;
+    -webkit-border-radius: 8px;
+    background-color: aqua;
+    
+  }
+  .grid-form1 form{
+    display: block;}
+
+  
+.grid-form1 h2, .grid-form1 h3 {
+  color: #1e83c6;
+  font-size: 32px;
+  margin-bottom: 1em;
+  margin-left: 20px;
+}
+
+  .tab-content{
+    padding-right: 0px;
+    /* margin-bottom: 20px; */
+  }
+   
+  #horizontal-form{
+    display: block;
+    margin: 20px;
+  } 
+   .control-label {
+        padding-top: 7px;
+        margin-bottom: 0;
+        text-align: right;
+    }
+
+  
+
+.form-group{
+  margin-bottom: 15px;
+  display: flex;
+  /* justify-content: center; */
+  /* text-align: center; */
+}
+label.col-sm-2.control-label {
+  font-size: 16px;
+  margin-top: 0px;
+  margin-right: 20px;
+  display: inline-block;
+
+}
+.col-sm-8{
+  position: relative;
+  width: 66.66666667%;
+ }
+.form-control1{
+  height: 40px;
+  display: inline;
+  justify-content: center;
+  /* text-align: center; */
+  width: 100%;
+}
+.row{
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+
+
+label.control-label {
+  color: #000;
+  font-size: 0.9em;
+  margin: 0;
+}
+.checkbox-inline label, .checkbox-inline1 label, .form-group label {
+  font-weight: 400;
+}
+.col-sm-2 {
+width: 16.66666667%;}
+.btn-create{
+  padding: 3px 10px;
+  margin-left: 60px;
+  display: inline;
+  margin-left: 218px;
+  background-color: #80c4f1;
+  color:black;
+  font-size: 15px;
+  border:2px solid rgb(98, 56, 4);
+  border-radius: 4px ;
+  cursor: pointer;
+}
+.btn-create:hover{
+  background-color: darkslateblue;
+  color: white;
+}
+
+.btn-reset{
+  padding: 3px 10px;
+  margin-left: 60px;
+  display: inline;
+  margin-left: 30px;
+  background-color: #80c4f1;
+  color: black;
+  font-size: 15px;
+  border:2px solid rgb(98, 56, 4);
+  border-radius: 4px ;
+  cursor: pointer;}
+
+  .btn-reset:hover{
+    background-color: darkslateblue;
+    color: white;
+
+  }
+  
+  /* manage page css */
+
+  .agile-tables{
+    margin:  20px 10px;
+    background-color: aqua;
+    border: 1px solid #5e7f8e;
+     border-radius: 4px;
+     display: flex;
+     justify-content: center;
+    
+}
+.w3l-table-info{
+ padding: 10px;
+}
+
+.w3l-table-info h2 {
+  padding: 10px;
+  color: #1e83c6;
+  font-size: 35px;
+  
+}
+.table {
+  width: 100%;
+} 
+ 
+table>thead{
+ 
+  padding: 30px;
+  border: 1px solid black;
+  height: 30px;
+  background-color:#00bcd4;
+  color:white;
+  font-size: 18px;
+  
+  }
+  table>tbody>tr {
+    height: 40px;
+    box-sizing: border-box;
+    color: #211b1b;
+    }
+
+    table th, table td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid #b5aeae;
+  }
+  td span{
+    padding: 4px 5px;
+  }
+  .btn {
+    display: inline-block;
+    margin-bottom: 0;
+    font-weight: 700;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    cursor: pointer;
+    background-image: none;
+    border: 0;
+    border-color: rgba(0, 0, 0, 0.07) rgba(0, 0, 0, 0.1) rgba(149, 28, 28, 0.18);
+    white-space: nowrap;
+    padding: 8px 15px;
+    border-radius: 3px;
+    letter-spacing: 0.02em;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+ 
+  .btn-primary {
+    font-size: 15PX;
+    color:white;
+    background-color: #55b3c6;
+}
+ 
+
+/* profile page  */
+
+.form-horizontal .form-group {
+  margin-right: 15px;
+  margin-left: 15px;
+}
+.form-group{
+
+ margin-bottom: 15px;
+  display: flex;
+
+}
+.input-group{
+  position: relative;
+  display: flex;
+  align-items: left;
+  width: 100%;
+  border-collapse: separate;
+  margin-bottom: 0em
+}
+label.control-label {
+  color: #000;
+  font-size: 0.9em;
+  margin: 0;
+}
+.checkbox-inline label, .checkbox-inline1 label, .form-group label {
+  font-weight: 400;
+}
+.control-label {
+  padding-top: 7px;
+  margin-bottom: 0;
+  text-align: right;
+}
+
+label.control-label {
+  color: #000;
+  font-size: 0.9em;
+  margin: 0;
+}
+
+  .col-md-8 {
+      width: 66.66666667%;
+      margin-left: 20px;
+  }
+  
+  .form-control1 {
+    height: 40px;
+    display: inline;
+    justify-content: center;
+    width: 100%;
+}
+
+
+  .col-md-1, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-md-10, .col-md-11, .col-md-12 {
+      float: left;
+  }
+   .btn-submit{
+    padding: 3px 10px;
+    display: inline;
+    margin-left: 152px;
+    background-color: #80c4f1;
+    color: black;
+    font-size: 15px;
+    border: 2px solid rgb(98, 56, 4);
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-submit:hover{
+  background-color: darkslateblue;
+  color: white;
+}
+
+
+
+  /* login page */
+
+  .login-page-full-container{
+    background-color: rgb(116, 120, 119);
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+  
+ 
+    
+    } 
+  .llcontainer{
+      
+      margin: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+   .llLogin_page {
+    margin-top: 10%; 
+    margin-bottom: 12% ;
+    border: 3px solid rgb(110, 48, 58);
+    border-radius: 30px ;
+    padding: 20px 20px;
+    background-color:rgb(8, 8, 8); 
+   } 
+   .llname-h1 {
+    color:aqua;
+    padding: 25px 20px ;
+   }
+  
+  .lb1{
+    color: aqua;
+    font-weight: bold;
+   }
+  
+  .inptxt1 {
+    border: 2px solid white ;
+    border-radius: 5px;
+    padding: 5px 20px;
+  }
+  .btn1{
+      border: 1.5px solid black ; 
+      border-radius: 7px;
+  }
+  
+  .btn1>a {
+    color:rgb(16, 18, 17);
+    background-color:aqua;
+     display: block;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-weight: bold ;
+  } 
+  
+  .btn1>a:hover {
+    background-color: gray ; 
+    color:white;
+  } 
+  .texttttt p{
+    color:aqua;
+    font-weight: bold;
+    font-size: 20px;
+  }
+   
+   .llicon{
+    display: flex;
+    justify-content:space-evenly;
+    padding:5px 10px ;
+    height: 40px; 
+    position: relative;
+    
+    } 
+  .llicon a i{
+      padding: 5px 0 ;
+      font-size: 23px;
+      color: aqua;
+     }
+  
+  .llicon a i:hover{
+      color: gray;
+      font-size: 27px;
+     }
+  
+  .lcontainertext_i a{
+   
+    text-transform: capitalize;
+    color:aqua;
+    text-decoration: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+  } 
+   .lcontainertext_i a:hover{
+    color:grey;
+    padding-left: 25px;
+    transition: 0.3s; }
+  
+   
+  
+ 
+ 
+ 
+  
+
+
